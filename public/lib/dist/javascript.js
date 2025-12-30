@@ -1,4 +1,4 @@
-import { conf as t, language as e } from "./typescript-DA_5WqHC.mjs";
+import { conf as t, language as e } from "./typescript.js";
 const i = t, o = {
   // Set defaultToken to invalid to see what you do not tokenize yet
   defaultToken: "invalid",

@@ -35,14 +35,13 @@ const createHTML = () => /*html*/`
   :host{
      display: grid;
      grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: minmax(0, 1fr);
+     grid-template-rows: minmax(0, 1fr);
   }
   #container {
     grid-row: 1/2;
     grid-column: 1/2;
     width: 100%;
     height: 100%;
-    border: 1px solid #ccc;
   }
 </style>
 

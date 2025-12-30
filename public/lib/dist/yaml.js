@@ -1,4 +1,4 @@
-import { l as e } from "./index-15e7_Z3f.mjs";
+import { l as e } from "./index.js";
 const t = {
   comments: {
     lineComment: "#"

@@ -1,4 +1,4 @@
-import { l as t } from "./index-15e7_Z3f.mjs";
+import { l as t } from "./index.js";
 const e = [
   "area",
   "base",

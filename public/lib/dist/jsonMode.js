@@ -1,6 +1,6 @@
-import { c as P, l as _, e as B } from "./index-15e7_Z3f.mjs";
-import { f as Q, g as G, C as J, H as Y, b as y, d as X, F as Z, S as $, e as K } from "./lspLanguageFeatures-CUgXNfn2.mjs";
-import { a as Ae, D as Oe, h as Ie, R as Ne, c as Le, i as Ee, j as De, t as Ue, k as Be } from "./lspLanguageFeatures-CUgXNfn2.mjs";
+import { c as P, l as _, e as B } from "./index.js";
+import { f as Q, g as G, C as J, H as Y, b as y, d as X, F as Z, S as $, e as K } from "./lspLanguageFeatures.js";
+import { a as Ae, D as Oe, h as Ie, R as Ne, c as Le, i as Ee, j as De, t as Ue, k as Be } from "./lspLanguageFeatures.js";
 const x = 120 * 1e3;
 class C {
   constructor(i) {

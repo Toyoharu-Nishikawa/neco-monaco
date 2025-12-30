@@ -1,4 +1,4 @@
-import { l as c } from "./index-15e7_Z3f.mjs";
+import { l as c } from "./index.js";
 const s = [
   "assign",
   "flush",

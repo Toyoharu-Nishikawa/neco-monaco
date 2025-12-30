@@ -1,4 +1,4 @@
-import { c as R, e as w, U as F, a as P, M as v, l as f, t as K, R as O } from "./index-15e7_Z3f.mjs";
+import { c as R, e as w, U as F, a as P, M as v, l as f, t as K, R as O } from "./index.js";
 class E {
   constructor(e, t) {
     this._modeId = e, this._defaults = t, this._worker = null, this._client = null, this._configChangeListener = this._defaults.onDidChange(() => this._stopWorker()), this._updateExtraLibsToken = 0, this._extraLibsChangeListener = this._defaults.onDidExtraLibsChange(

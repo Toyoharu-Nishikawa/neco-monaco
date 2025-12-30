@@ -20,7 +20,11 @@ export default defineConfig({
     rollupOptions: {
       output: {
 //        inlineDynamicImports: true,
-        entryFileNames: 'index.js', // ここで指定します
+//        entryFileNames: 'index.js', // ここで指定します
+//        chunkFileNames: 'chunk-[name].js', // ← hashなし
+        entryFileNames: 'monaco-editor-wc.js',
+        chunkFileNames: '[name].js',
+        assetFileNames: '[name][extname]',
       }
     }
   },

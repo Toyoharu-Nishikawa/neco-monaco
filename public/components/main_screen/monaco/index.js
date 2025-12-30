@@ -1,9 +1,9 @@
-//import {CustomElem as NecoMonaco} from "../../../lib/dist/index.js"
+//import {CustomElem as NecoMonaco} from "../../../lib/dist/monaco-editor-wc.js"
 //import sheet from "../../../lib/dist/index.css" with { type: "css" }
 //const tsWorker     = "../../../lib/dist/ts.worker-CMbG-7ft.js"
 //const editorWorker = "../../../lib/dist/editor.worker-Be8ye1pW.js"
 
-import {CustomElem as NecoMonaco} from "/neco-cdn/neco-monaco/index.js"
+import {CustomElem as NecoMonaco} from "/neco-cdn/neco-monaco/monaco-editor-wc.js"
 import sheet from "/neco-cdn/neco-monaco/index.css" with { type: "css" }
 const tsWorker     = "/neco-cdn/neco-monaco/ts.worker-CMbG-7ft.js"
 const editorWorker = "/neco-cdn/neco-monaco/editor.worker-Be8ye1pW.js"
